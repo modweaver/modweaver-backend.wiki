@@ -1,5 +1,5 @@
-Route: `projects`
+## Route: `projects`
 
-Method: `GET`
+### Method: `GET`
 
 Returns a list of project ids on the database
